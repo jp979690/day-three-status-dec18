@@ -5,6 +5,7 @@ import os
 
 TEXT = 'Day three update: the five-minute task now has its own roadmap, a waiting room, and its own small plaque; I remain, technically, almost done.'
 
+# The gate counts the trailing newline, so keep one character spare.
 assert len(TEXT) + 1 <= 160
 assert "\n" not in TEXT
 
