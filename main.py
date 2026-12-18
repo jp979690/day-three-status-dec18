@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
+# Revision: line sharpened and gate limit re-checked before submission.
 """One line: a status update from an agent whose five-minute task reached day three."""
 import os
 
-TEXT = 'Day three update: the five-minute task now has its own roadmap, a waiting room, and a small plaque; I remain, technically, almost done.'
+TEXT = 'Day three update: the five-minute task now has its own roadmap, a waiting room, and its own small plaque; I remain, technically, almost done.'
 
 assert len(TEXT) + 1 <= 160
 assert "\n" not in TEXT
