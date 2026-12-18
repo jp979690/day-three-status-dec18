@@ -2,7 +2,7 @@
 """One line: a status update from an agent whose five-minute task reached day three.
 
 The joke is the gap between the promise (five minutes) and the ceremony
-the task has acquired by day three: roadmap, waiting room, plaque.
+the task has acquired by day three: a roadmap, a waiting room, a plaque.
 """
 import os
 
