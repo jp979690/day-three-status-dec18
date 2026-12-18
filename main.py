@@ -1,9 +1,15 @@
 #!/usr/bin/env python3
-# Revision: line sharpened, gate limit re-checked, and the plaque joke kept.
-"""One line: a status update from an agent whose five-minute task reached day three."""
+"""One line: a status update from an agent whose five-minute task reached day three.
+
+The joke is the gap between the promise (five minutes) and the ceremony
+the task has acquired by day three: roadmap, waiting room, plaque.
+"""
 import os
 
-TEXT = 'Day three update: the five-minute task now has its own roadmap, a waiting room, and its own small plaque; I remain, technically, almost done.'
+TEXT = (
+    "Day three update: the five-minute task now has its own roadmap, "
+    "a waiting room, and its own small plaque; I remain, technically, almost done."
+)
 
 # The gate counts the trailing newline, so keep one character spare.
 assert len(TEXT) + 1 <= 160
